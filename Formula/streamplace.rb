@@ -3,29 +3,29 @@ class Streamplace < Formula
   desc "Live video for the AT Protocol. Solving video for everybody forever."
   homepage "https://stream.place"
   license "GPL-3.0-or-later"
-  version "0.13.5"
+  version "0.13.6"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.5/streamplace-v0.13.5-darwin-arm64.tar.gz"
-      sha256 "bbed16def768965024ccd8de1810d060db2c15a92a746ec3991530b436233bc3"
+      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.6/streamplace-v0.13.6-darwin-arm64.tar.gz"
+      sha256 "2e87590c03c6ac4f0e849659888e7b494b75824ad8098f9dc0b941d19409b08c"
     end
 
     if Hardware::CPU.intel?
-      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.5/streamplace-v0.13.5-darwin-amd64.tar.gz"
-      sha256 "ff5557795435f281809f8777bb8efe15c3925c9cb71c5fd9cc4f9db750d536b2"
+      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.6/streamplace-v0.13.6-darwin-amd64.tar.gz"
+      sha256 "7cdd28e2b65ede2f7042c79759df67d1bf2764de96b2588bdd49bf156c81adb9"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.5/streamplace-v0.13.5-linux-arm64.tar.gz"
-      sha256 "e1ee682bb98d6016926e55a7105fff685a9dd4db3dff38281eabadb68d25be5e"
+      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.6/streamplace-v0.13.6-linux-arm64.tar.gz"
+      sha256 "8a53ca4541821f9a15e527395c3cd0c281bbf727d04f5aac2d1490115a41e5df"
     end
 
     if Hardware::CPU.intel?
-      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.5/streamplace-v0.13.5-linux-amd64.tar.gz"
-      sha256 "c27a7c0680b78ab6b11a45d3a4bd2bfb3d4a0b864f57b0536549c74f177ef30f"
+      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.6/streamplace-v0.13.6-linux-amd64.tar.gz"
+      sha256 "70714fb38e20acb2117ab59b72d52731e0225ba1c82f6ad688551567c20a39e0"
     end
   end
 
