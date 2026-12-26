@@ -3,29 +3,29 @@ class Streamplace < Formula
   desc "Live video for the AT Protocol. Solving video for everybody forever."
   homepage "https://stream.place"
   license "GPL-3.0-or-later"
-  version "0.13.11"
+  version "0.13.12"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.11/streamplace-v0.13.11-darwin-arm64.tar.gz"
-      sha256 "b4d39c81c7afd5741d4fc6afbc7edcbd545622327efb98c616920ab24e9f9c75"
+      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.12/streamplace-v0.13.12-darwin-arm64.tar.gz"
+      sha256 "d037997dc2e913ccdefb2789f293693030624a36a0400255e0e2c73d1b80331e"
     end
 
     if Hardware::CPU.intel?
-      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.11/streamplace-v0.13.11-darwin-amd64.tar.gz"
-      sha256 "221acb98b05ebf19253251e4ed48e78558435dbcea7ea25db97a9520b1ff829d"
+      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.12/streamplace-v0.13.12-darwin-amd64.tar.gz"
+      sha256 "c908da8c695cd16acaf710ded122c1187809dfb9f3408e0e28b8504aed7f2b37"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.11/streamplace-v0.13.11-linux-arm64.tar.gz"
-      sha256 "5826ae854459c3a31cddc8aeaf9f3b6c4e84ac091be82622a856c97276a26b24"
+      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.12/streamplace-v0.13.12-linux-arm64.tar.gz"
+      sha256 "f03e47a74c5c4ed30c07c586006193a37e555fc1c32809c9d0228fe2cc67d13f"
     end
 
     if Hardware::CPU.intel?
-      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.11/streamplace-v0.13.11-linux-amd64.tar.gz"
-      sha256 "3616a25a597030fbea5ffde0122a3c4fb234bcf628112d8281dfe53d3efe5f97"
+      url "https://git-cloudflare.stream.place/api/v4/projects/1/packages/generic/latest/v0.13.12/streamplace-v0.13.12-linux-amd64.tar.gz"
+      sha256 "b6a4445517b5cd5912c9f248983329858640d7236107b22e3e7e61bb10eb32c7"
     end
   end
 
